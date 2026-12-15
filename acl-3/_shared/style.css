@@ -286,7 +286,13 @@ mark{background:#dfe6ec;color:inherit;padding:1px 3px;border-radius:3px}
 .content .cap{font-family:var(--sans);font-size:.76rem;color:#9aa0a6;margin:.45rem 0 0;line-height:1.8;text-align:center}
 .content .figtxt{height:0;overflow:hidden}
 
-/* extra.css（共用体例补充，见 参考/guwen3-lec6）*/
+.content .figure img{width:auto;max-width:100%;height:auto;margin:0 auto;cursor:zoom-in}
+.lb-mask{position:fixed;inset:0;background:rgba(245,245,245,.4);backdrop-filter:blur(2px);
+  z-index:900;display:none}
+.lb-img{position:fixed;left:50%;top:50%;transform:translate(-50%,-50%);
+  max-width:92vw;max-height:92vh;z-index:901;display:none;border-radius:4px;
+  box-shadow:0 10px 40px rgba(31,35,40,.35);cursor:zoom-out;background:#fff}
+
 /* ============================================================
    共用正文体例补充（对齐 笔记/参考/guwen3-lec6/styles）
    只补 .content 下的正文组件；图块样式不在此文件（见 note.py 注入部分）。
@@ -343,10 +349,9 @@ mark{background:#dfe6ec;color:inherit;padding:1px 3px;border-radius:3px}
   border:1px solid #ded8cc;border-left:3px solid var(--pri);border-radius:8px;padding:11px 14px;
   margin:.2rem 0 1.5rem;break-inside:avoid}
 
-/* ── 图块：按原尺寸显示，不拉伸小图；点击放大 ── */
-.content .figure img{width:auto;max-width:100%;height:auto;margin:0 auto;cursor:zoom-in}
-.lb-mask{position:fixed;inset:0;background:rgba(245,245,245,.4);backdrop-filter:blur(2px);
-  z-index:900;display:none}
-.lb-img{position:fixed;left:50%;top:50%;transform:translate(-50%,-50%);
-  max-width:92vw;max-height:92vh;z-index:901;display:none;border-radius:4px;
-  box-shadow:0 10px 40px rgba(31,35,40,.35);cursor:zoom-out;background:#fff}
+/* ── 统一补充：.notecard 的 .ncsum 版式（原 style-44636346 独有） ── */
+.content .notecard .ncsum .bn2{
+  display:block;padding:5px 12px;background:rgba(14,116,144,.13);color:#075985;
+  font:600 12px/1.6 var(--sans);
+}
+.content .notecard .ncsum .bd{padding:9px 12px 11px;font-size:.89rem;line-height:1.85;color:#1f2937;text-indent:0}
