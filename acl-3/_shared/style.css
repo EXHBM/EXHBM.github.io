@@ -308,14 +308,14 @@ mark{background:#dfe6ec;color:inherit;padding:1px 3px;border-radius:3px}
   margin:1.15rem 0 1.15rem;
 }
 .content .notecard.sumcard{margin:1.15rem 0 .5rem}
-.content .notecard .bn2{
+.content .notecard .ncsum .bn2{
   display:block;padding:5px 12px;background:rgba(14,116,144,.13);color:#075985;
   font:600 12px/1.6 var(--sans);
 }
-.content .notecard .bd{
+.content .notecard .ncsum .bd{
   padding:9px 12px 11px;font-size:.89rem;line-height:1.85;color:#1f2937;text-indent:0;
 }
-.content .notecard.sumcard .bd{padding:9px 12px}
+.content .notecard.sumcard .ncsum .bd{padding:9px 12px}
 .content .notecard details.trbox{
   border:0;border-radius:0;margin:0;border-top:1px solid rgba(14,116,144,.22);
 }
@@ -348,10 +348,3 @@ mark{background:#dfe6ec;color:inherit;padding:1px 3px;border-radius:3px}
 .content .box{font-size:.93rem;line-height:1.8;text-indent:0;text-align:justify;background:#fffdf9;
   border:1px solid #ded8cc;border-left:3px solid var(--pri);border-radius:8px;padding:11px 14px;
   margin:.2rem 0 1.5rem;break-inside:avoid}
-
-/* ── 统一补充：.notecard 的 .ncsum 版式（原 style-44636346 独有） ── */
-.content .notecard .ncsum .bn2{
-  display:block;padding:5px 12px;background:rgba(14,116,144,.13);color:#075985;
-  font:600 12px/1.6 var(--sans);
-}
-.content .notecard .ncsum .bd{padding:9px 12px 11px;font-size:.89rem;line-height:1.85;color:#1f2937;text-indent:0}
