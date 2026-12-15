@@ -335,7 +335,7 @@ mark{background:#dfe6ec;color:inherit;padding:1px 3px;border-radius:3px}
 .topbar select option{color:var(--ink);background:#fff}
 
 .content .unc{font-size:.93em;color:#475569;background:#f1f5f9;border:1px solid #e2e8f0;
-  border-bottom:1px dotted #94a3b8;padding:1px 5px;border-radius:4px;white-space:nowrap}
+  border-bottom:1px dotted #94a3b8;padding:1px 5px;border-radius:4px;white-space:normal;overflow-wrap:anywhere}
 .content figure.fig{margin:1.15rem 0 1.4rem;break-inside:avoid;page-break-inside:avoid}
 .content figure.fig img{display:block;width:100%;height:auto;border:1px solid #dcd9d1;border-radius:6px}
 .content figure.fig figcaption{font-family:var(--sans);font-size:.76rem;line-height:1.65;color:#8b9096;
